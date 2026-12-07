@@ -11,7 +11,8 @@ let package = Package(
         .executableTarget(
             name: "aegis",
             dependencies: [.product(name: "MacAppKit", package: "app-kit")],
-            path: "Sources"
+            path: "Sources",
+            exclude: ["Resources"]
         )
     ]
 )
