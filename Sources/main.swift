@@ -56,8 +56,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     private func show(_ entries: [Entry]) {
         let picker = PickerPanel<Entry>(title: "Aegis", placeholder: "Search OTPs…",
-                                        searchKey: "Picker.lastSearch",
-                                        appearance: NSAppearance(named: .darkAqua))
+                                        searchKey: "Picker.lastSearch")
         picker.setFilter { query, entries in
             let q = query.lowercased()
             return entries.compactMap { e -> (Entry, Int)? in
